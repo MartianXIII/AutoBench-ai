@@ -1,0 +1,20 @@
+benchmark:
+  id: cpu_stress_baseline
+  name: CPU Stress Baseline
+  tool: python_builtin
+  description: Simulated CPU workload for baseline benchmarking
+  version: 1
+
+execution:
+  threads: 2
+  duration_seconds: 10
+  timeout_seconds: 20
+  retries: 0
+
+metadata:
+  owner: performance-engineering
+  environment: local-dev
+  tags:
+    - cpu
+    - baseline
+    - day1
